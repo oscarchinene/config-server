@@ -26,7 +26,9 @@ eureka.client.register-with-eureka=false
 - Prefixo das URLs de configuração: /config
 
 ## 🚀 Executando localmente
-- mvn spring-boot:run
+```
+mvn spring-boot:run
+````
 
 ## Configurações disponíveis em:
 - http://localhost:8888/config
